@@ -1,26 +1,8 @@
 pipeline {
 
-    agent {
-        docker {
-            image 'python:3.12-bookworm'
-            args '-u root:root'
-        }
-    }
-
-    options {
-        skipDefaultCheckout(true)
-    }
+    agent any
 
     stages {
-
-        stage('Install Git') {
-            steps {
-                sh '''
-                    apt-get update
-                    apt-get install -y git
-                '''
-            }
-        }
 
         stage('Checkout') {
             steps {
