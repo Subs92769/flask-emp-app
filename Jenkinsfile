@@ -14,8 +14,8 @@ pipeline {
         stage('Check Python') {
             steps {
                 sh '''
-                    python --version
-                    pip --version
+                    python3 --version
+                    pip3 --version
                 '''
             }
         }
